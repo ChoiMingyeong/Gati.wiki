@@ -22,3 +22,12 @@
 
 </div>
 </details>
+<details>
+<summary>📝 2주차 주간 일지(2025.07.28-2025.08.03)</summary>
+<div markdown="1">
+
+- [[🧾 최민경]]
+- [[🧾 나동훈]]
+
+</div>
+</details>
