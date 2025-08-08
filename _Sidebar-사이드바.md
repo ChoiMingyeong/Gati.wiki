@@ -22,12 +22,25 @@
 
 </div>
 </details>
+
 <details>
 <summary>📝 2주차 주간 일지(2025.07.28-2025.08.03)</summary>
 <div markdown="1">
 
 - [[🧾 2주차 최민경]]
 - [[🧾 2주차 나동훈]]
+
+</div>
+</details>
+
+<details>
+<summary>📝 3주차 주간 일지(2025.08.04-2025.08.10)</summary>
+<div markdown="1">
+
+- [[🧾 3주차 최민경]]
+- [[🧾 3주차 나동훈]]
+- [[🧾 3주차 고수경]]✨
+- [[🧾 3주차 나지호]]✨
 
 </div>
 </details>
