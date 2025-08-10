@@ -1,7 +1,7 @@
 ## Documents
 
 <details>
-<summary>NetworkCore</summary>
+<summary>WebCore</summary>
 <div markdown="1">
 - [[개요]]
 </div>
