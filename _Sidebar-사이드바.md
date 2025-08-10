@@ -1,11 +1,9 @@
 ## Documents
 
 <details>
-<summary>DataTable Editor</summary>
+<summary>NetworkCore</summary>
 <div markdown="1">
-
 - [[API]]
-
 </div>
 </details>
 
