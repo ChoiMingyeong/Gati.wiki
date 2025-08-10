@@ -2,12 +2,20 @@
 
 <details>
 <summary>WebCore</summary>
-<div markdown="1">
+
 - [[개요]]
+
+<details>
+<summary>구성 요소</summary>
+<div markdown="2">
+
+- [[GatiServer]]
+- [[GatiClient]]
+- [[IServerPacketRouter]]
+- [[IClientPacketRouter]]
+
 </div>
-<div markdown="1">
-- [[API]]
-</div>
+</details>
 </details>
 
 ---
