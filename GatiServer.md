@@ -1,1 +1,1 @@
-[파일 보기](https://github.com/ChoiMingyeong/Gati/Projects/NetworkCore/WebCore/Socket/Server/GatiServer.cs)
+<iframe src="https://github.com/ChoiMingyeong/Gati/blob/main/Projects/NetworkCore/WebCore/Socket/Server/GatiServer.cs" width="100%" height="400"></iframe>
