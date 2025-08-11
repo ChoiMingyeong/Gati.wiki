@@ -1,1 +1,1 @@
-[파일 보기](https://github.com/Projects/NetworkCore/WebCore/Socket/Server/GatiServer.cs)
+[파일 보기](https://github.com/ChoiMingyeong/Gati/Projects/NetworkCore/WebCore/Socket/Server/GatiServer.cs)
