@@ -11,8 +11,6 @@
 
 - [[GatiServer]]
 - [[GatiClient]]
-- [[IServerPacketRouter]]
-- [[IClientPacketRouter]]
 
 </div>
 </details>
