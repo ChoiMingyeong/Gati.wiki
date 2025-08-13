@@ -10,6 +10,7 @@
 <div markdown="2">
 
 - [[GatiServer]]
+- [[ClientSession]]
 - [[GatiClient]]
 
 </div>
