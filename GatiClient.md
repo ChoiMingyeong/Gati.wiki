@@ -7,6 +7,7 @@ GatiServer와 동일하게 제네릭 라우터를 사용하며, 라우터는 ICl
 `public async Task ConnectAsync(string uri)`
 * 예: "ws://localhost:5000/ws/"
 * 지정된 URI에 WebSocket 연결을 생성하고 수신 루프(RouteLoopAsync) 시작
+
 `public async Task SendAsync<TPacket>(TPacket packet) where TPacket : IPacket`
 * 지정된 패킷을 서버로 전송
 * TPacket은 IPacket 구현체여야 함
