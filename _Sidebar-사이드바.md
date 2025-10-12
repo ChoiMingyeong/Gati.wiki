@@ -148,3 +148,12 @@
 
 </div>
 </details>
+
+<details>
+<summary>📝 12주차 주간 일지(2025.10.06-2025.10.12)</summary>
+<div markdown="1">
+
+- 추석연휴🍂
+
+</div>
+</details>
